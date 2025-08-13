@@ -2,7 +2,7 @@
 <h3 align="center">Coding to Solve Problems!</h3>
 
 <h3>
-  Check my other Account
+  Check my other Account: [CoderKinley](https://github.com/CoderKinley)
 </h3>
 
 <div>
